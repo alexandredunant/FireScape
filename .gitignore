@@ -68,3 +68,6 @@ review/*.synctex.gz
 
 # Scratch work (style samples, intermediate drafts)
 temp/
+
+# Review manuscript: kept in a separate private repository checked out in review/
+review/
